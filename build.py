@@ -389,6 +389,13 @@ def head_html(*, title: str, desc: str, canonical: str, root: str, og_image: str
               og_type: str = "website", jsonld: str = "", extra: str = "",
               og_w: int = 1200, og_h: int = 630) -> str:
     ld = ('\n<script type="application/ld+json">\n' + jsonld + "\n</script>") if jsonld.strip() else ""
+    verif = ""
+    for key in ("google_site_verification", "naver_site_verification", "daum_site_verification"):
+        val = (SITE.get(key) or "").strip()
+        if val:
+            name = key.replace("_", "-")
+            verif += f'\n<meta name="{name}" content="{esc(val)}" />'
+
     return f"""<!DOCTYPE html>
 <html lang="{SITE["lang"]}">
 <head>
@@ -398,7 +405,7 @@ def head_html(*, title: str, desc: str, canonical: str, root: str, og_image: str
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="{esc(SITE["site_name"])}">
-<meta name="theme-color" content="#28463b">
+<meta name="theme-color" content="#28463b">{verif}
 <link rel="canonical" href="{esc(canonical)}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="{esc(SITE["site_name"])}">
