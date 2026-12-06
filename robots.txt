@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /content/
+
+# AI 검색·챗봇용 요약
+# https://ninjayuja.github.io/cheonga-incheon/llms.txt
+
+Sitemap: https://ninjayuja.github.io/cheonga-incheon/sitemap.xml
