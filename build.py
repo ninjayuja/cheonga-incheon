@@ -871,6 +871,7 @@ def render_post(post: dict, prev: dict | None, nxt: dict | None, related: list[d
       <ul class="tag-row">{tags}</ul>
     </footer>
   </article>
+{counsel_panel()}
 {cta_block("../")}
 {rel_html}
 {nav_html}
