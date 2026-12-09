@@ -28,6 +28,11 @@
 
 ## 최근 글
 
+- [인천 남동·미추홀·연수·송도에서 오시는 길 — 인천1호선 하나면 경인교대역](https://ninjayuja.github.io/cheonga-incheon/posts/namdong-michuhol-yeonsu-songdo-osineun-gil.html) — 지역·안내, 2026-12-10
+- [직장에서 사람이 제일 어려울 때 — 상사·동료, 그리고 자리 이동을 함께 보는 순서](https://ninjayuja.github.io/cheonga-incheon/posts/jikjang-sangsa-dongryo-jari-idong.html) — 고민상담, 2026-12-10
+- [부적, 무엇이고 무엇이 아닌가 — 흔히 오해하는 다섯 가지](https://ninjayuja.github.io/cheonga-incheon/posts/bujeok-ohae-daseot.html) — 신점·신내림·굿, 2026-12-10
+- [2027 정미년 닭띠 — 흙이 금을 낳는 해, 9월을 내 달로 쓰는 법](https://ninjayuja.github.io/cheonga-incheon/posts/2027-daktti-togeum.html) — 띠별운세, 2026-12-10
+- [2027 정미년 재물운 — 들어오는 돈보다 나가는 돈을 먼저 보는 해](https://ninjayuja.github.io/cheonga-incheon/posts/2027-jeongmi-jaemul-un.html) — 신년운세, 2026-12-10
 - [청라·검단·영종에서 차 없이 오시는 길 — 공항철도 계양역에서 한 번만 갈아타면](https://ninjayuja.github.io/cheonga-incheon/posts/cheongna-geomdan-yeongjong-osineun-gil.html) — 지역·안내, 2026-12-09
 - [가게 문을 닫을까 고민될 때 — 폐업 앞에서 함께 보는 다섯 가지](https://ninjayuja.github.io/cheonga-incheon/posts/gage-mun-dadeul-ppeopyeop.html) — 고민상담, 2026-12-09
 - [촛불 하나 켜 두는 시간 — 애동제자가 상담 전에 정성을 올리는 방식](https://ninjayuja.github.io/cheonga-incheon/posts/aedong-chotbul-jeongseong.html) — 신점·신내림·굿, 2026-12-09
@@ -43,11 +48,6 @@
 - [사업·재물·이직이 막혔을 때 신점에서 함께 보는 것](https://ninjayuja.github.io/cheonga-incheon/posts/saeop-jaemul-ijik.html) — 고민상담, 2026-12-07
 - [치성·기도·굿이 필요한 때와 아닌 때 — 겁주지 않고 정직하게](https://ninjayuja.github.io/cheonga-incheon/posts/chiseong-gido-gut.html) — 신점·신내림·굿, 2026-12-07
 - [갓 신내림 받은 애동무당이 신점을 볼 때 — 청아아씨가 먼저 하는 일](https://ninjayuja.github.io/cheonga-incheon/posts/aedong-sinjeom-iyagi.html) — 신점·신내림·굿, 2026-12-07
-- [2027 정미년 띠별운세 ② — 충과 원진이 오는 해, 소·쥐·용이 지킬 것](https://ninjayuja.github.io/cheonga-incheon/posts/2027-ttibyeol-haban.html) — 띠별운세, 2026-12-07
-- [2027 정미년 띠별운세 ① — 삼재의 끝과 본명년, 양·돼지·토끼의 마무리](https://ninjayuja.github.io/cheonga-incheon/posts/2027-ttibyeol-sangban.html) — 띠별운세, 2026-12-07
-- [2027년 삼재와 대운 — 새해 흐름을 가르는 두 갈래](https://ninjayuja.github.io/cheonga-incheon/posts/2027-samjae-daewoon.html) — 신년운세, 2026-12-07
-- [신년운세 보기 전에 챙기면 좋은 세 가지 — 질문·달력·마음](https://ninjayuja.github.io/cheonga-incheon/posts/sinnyeon-unse-boegi-jeon-junbi.html) — 신년운세, 2026-12-07
-- [2027 정미년 신년운세 총운 — 붉은 양의 해, 무엇부터 움직일까](https://ninjayuja.github.io/cheonga-incheon/posts/2027-jeongmi-chongun.html) — 신년운세, 2026-12-07
 
 ## 자주 묻는 질문
 
