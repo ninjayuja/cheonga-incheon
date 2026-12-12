@@ -28,6 +28,11 @@
 
 ## 최근 글
 
+- [인천 중구·동구에서 오시는 길 — 인천역·동인천역에서 1호선 두 번이면 경인교대역](https://ninjayuja.github.io/cheonga-incheon/posts/incheon-junggu-donggu-osineun-gil.html) — 지역·안내, 2026-12-13
+- [빌려준 돈, 언제까지 기다려야 할까 — 마음과 서류를 함께 정리하는 순서](https://ninjayuja.github.io/cheonga-incheon/posts/billyeojun-don-gidarim.html) — 고민상담, 2026-12-13
+- [신병(神病)과 몸의 병 — 신당 앞에서 병원을 먼저 권하는 이유](https://ninjayuja.github.io/cheonga-incheon/posts/sinbyeong-mom-ui-byeong.html) — 신점·신내림·굿, 2026-12-13
+- [2027 정미년 쥐띠 — 원진과 해, 막힌 물길을 돌아가는 법](https://ninjayuja.github.io/cheonga-incheon/posts/2027-jwitti-wonjin-hae.html) — 띠별운세, 2026-12-13
+- [2027 정미년 인연운·대인운 — 곁의 온도를 다시 재는 해](https://ninjayuja.github.io/cheonga-incheon/posts/2027-inyeonun-daeinun.html) — 신년운세, 2026-12-13
 - [일산·고양에서 오시는 길 — 서해선과 공항철도로 두 번만 갈아타면](https://ninjayuja.github.io/cheonga-incheon/posts/ilsan-goyang-osineun-gil.html) — 지역·안내, 2026-12-12
 - [부모님 간병에 지칠 때 — 돌보는 사람이 먼저 챙길 네 가지](https://ninjayuja.github.io/cheonga-incheon/posts/bumonim-ganbyeong-jichil-ttae.html) — 고민상담, 2026-12-12
 - [조상꿈과 선몽 — 꿈에 조상이 오셨을 때 신당에서 함께 보는 것](https://ninjayuja.github.io/cheonga-incheon/posts/josang-kkum-seonmong.html) — 신점·신내림·굿, 2026-12-12
@@ -43,11 +48,6 @@
 - [부적, 무엇이고 무엇이 아닌가 — 흔히 오해하는 다섯 가지](https://ninjayuja.github.io/cheonga-incheon/posts/bujeok-ohae-daseot.html) — 신점·신내림·굿, 2026-12-10
 - [2027 정미년 닭띠 — 흙이 금을 낳는 해, 9월을 내 달로 쓰는 법](https://ninjayuja.github.io/cheonga-incheon/posts/2027-daktti-togeum.html) — 띠별운세, 2026-12-10
 - [2027 정미년 재물운 — 들어오는 돈보다 나가는 돈을 먼저 보는 해](https://ninjayuja.github.io/cheonga-incheon/posts/2027-jeongmi-jaemul-un.html) — 신년운세, 2026-12-10
-- [청라·검단·영종에서 차 없이 오시는 길 — 공항철도 계양역에서 한 번만 갈아타면](https://ninjayuja.github.io/cheonga-incheon/posts/cheongna-geomdan-yeongjong-osineun-gil.html) — 지역·안내, 2026-12-09
-- [가게 문을 닫을까 고민될 때 — 폐업 앞에서 함께 보는 다섯 가지](https://ninjayuja.github.io/cheonga-incheon/posts/gage-mun-dadeul-ppeopyeop.html) — 고민상담, 2026-12-09
-- [촛불 하나 켜 두는 시간 — 애동제자가 상담 전에 정성을 올리는 방식](https://ninjayuja.github.io/cheonga-incheon/posts/aedong-chotbul-jeongseong.html) — 신점·신내림·굿, 2026-12-09
-- [2027 정미년 토끼띠 — 삼 년 삼재를 닫는 해, 9월을 어떻게 지날까](https://ninjayuja.github.io/cheonga-incheon/posts/2027-tokki-tti-samjae-machimak.html) — 띠별운세, 2026-12-09
-- [2027 정미년 건강운 — 몸이 먼저 보내는 신호를 읽는 해](https://ninjayuja.github.io/cheonga-incheon/posts/2027-jeongmi-geonkang-un.html) — 신년운세, 2026-12-09
 
 ## 자주 묻는 질문
 
