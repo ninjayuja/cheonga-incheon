@@ -28,6 +28,11 @@
 
 ## 최근 글
 
+- [서울 노원·성북·중랑에서 오시는 길 — 7호선·1호선·경춘선과 자가용 노선 비교](https://ninjayuja.github.io/cheonga-incheon/posts/seoul-nowon-seongbuk-jungnang-osineun-gil.html) — 지역·안내, 2026-12-24
+- [명절·연말 가족 모임이 버거울 때 — 마음을 덜 상하고 자리를 지키는 네 가지 기준](https://ninjayuja.github.io/cheonga-incheon/posts/myeongjeol-yeonmal-gajok-moim-gijun.html) — 고민상담, 2026-12-24
+- [신점 예약 전 문자 한 통, 어떻게 보내면 좋을까 — 성함·생년월일·질문 정리 예시](https://ninjayuja.github.io/cheonga-incheon/posts/sinjeom-yeyak-munja-yeshi.html) — 신점·신내림·굿, 2026-12-24
+- [2027 정미년 원숭이띠(申) — 화극금과 토생금 사이, 서두르지 않고 결과를 모으는 법](https://ninjayuja.github.io/cheonga-incheon/posts/2027-wonsungitti-hwageukgeum-gyeolgwa.html) — 띠별운세, 2026-12-24
+- [2027 정미년 상반기(입춘~하지) 꼭 챙길 절기와 월별 흐름 — 2월부터 6월까지 한눈에](https://ninjayuja.github.io/cheonga-incheon/posts/2027-jeongmi-sangbangi-jeolgi-wolbyeol.html) — 신년운세, 2026-12-24
 - [화성(동탄)·오산·평택에서 오시는 길 — GTX·1호선·광역철도와 자가용 노선 비교](https://ninjayuja.github.io/cheonga-incheon/posts/hwaseong-dongtan-osan-pyeongtaek-osineun-gil.html) — 지역·안내, 2026-12-23
 - [이직·퇴사를 앞두고 마음이 흔들릴 때 — 실업급여·퇴직금과 현실 계산부터 챙기는 순서](https://ninjayuja.github.io/cheonga-incheon/posts/ijik-toesa-sileopgeupyeo-hyeonsil-gyesan.html) — 고민상담, 2026-12-23
 - [신점 상담을 마치고 집으로 돌아가는 길 — 들은 말을 내 삶에 옮기는 세 가지 방법](https://ninjayuja.github.io/cheonga-incheon/posts/sinjeom-sangdam-hu-dora-ganeun-gil.html) — 신점·신내림·굿, 2026-12-23
@@ -43,11 +48,6 @@
 - [동업·자영업 가게를 정리하거나 새로 시작할 때 — 감정보다 숫자와 계약서부터 보는 법](https://ninjayuja.github.io/cheonga-incheon/posts/dongeop-jayeongeop-gyeyakseo-gwonrigeum-jeongni.html) — 고민상담, 2026-12-21
 - [2027 정미년, 집안의 어른과 부모님 건강·안부를 먼저 살필 달과 챙길 순서](https://ninjayuja.github.io/cheonga-incheon/posts/2027-jeongmi-eoreun-bumonim-geongang-anbu.html) — 신년운세, 2026-12-21
 - [2027 정미년 돼지띠(亥) — 해묘미(亥卯未) 삼합이 여는 해, 숨은 복과 지출 관리](https://ninjayuja.github.io/cheonga-incheon/posts/2027-dwaejitti-haemyomi-samhap-jichul.html) — 띠별운세, 2026-12-21
-- [인천 서구(청라·가정·루원시티·석남)에서 오시는 길 — 인천2호선·공항철도·버스 노선 비교](https://ninjayuja.github.io/cheonga-incheon/posts/incheon-seogu-cheongna-gajeong-seoknam-osineun-gil.html) — 지역·안내, 2026-12-20
-- [남에게 말 못 할 가정사·가족 갈등 — 감정을 가라앉히고 거리를 재는 법](https://ninjayuja.github.io/cheonga-incheon/posts/gajeongsa-gajok-galdeung-geori-dugi.html) — 고민상담, 2026-12-20
-- [부적과 기도·치성, 꼭 필요할 때와 굳이 하지 않아도 될 때](https://ninjayuja.github.io/cheonga-incheon/posts/bujeok-gido-chiseong-pilyo-gijun.html) — 신점·신내림·굿, 2026-12-20
-- [2027 정미년 말띠(午) — 오미(午未) 육합이 여는 한 해, 햇빛을 모으는 법](https://ninjayuja.github.io/cheonga-incheon/posts/2027-maltti-omi-yukhap-haetbit.html) — 띠별운세, 2026-12-20
-- [2027 정미년, 연애·재회·결혼의 문이 열리는 달과 잠그는 달](https://ninjayuja.github.io/cheonga-incheon/posts/2027-jeongmi-yeonae-jaehoe-gyeolhon-dal.html) — 신년운세, 2026-12-20
 
 ## 자주 묻는 질문
 
